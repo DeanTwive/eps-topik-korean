@@ -1,0 +1,765 @@
+[
+  {
+    "koreanWord": "안녕하세요",
+    "englishTranslation": "Hello",
+    "pronunciationGuide": "Annyeonghaseyo",
+    "category": "greetings",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "감사합니다",
+    "englishTranslation": "Thank you",
+    "pronunciationGuide": "Gamsahamnida",
+    "category": "greetings",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "안녕히 가세요",
+    "englishTranslation": "Goodbye",
+    "pronunciationGuide": "Annyeonghi gaseyo",
+    "category": "greetings",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "실례합니다",
+    "englishTranslation": "Excuse me",
+    "pronunciationGuide": "Sillyehamnida",
+    "category": "greetings",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "네",
+    "englishTranslation": "Yes",
+    "pronunciationGuide": "Ne",
+    "category": "greetings",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "아니요",
+    "englishTranslation": "No",
+    "pronunciationGuide": "Aniyo",
+    "category": "greetings",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "미안합니다",
+    "englishTranslation": "Sorry",
+    "pronunciationGuide": "Mianhamnida",
+    "category": "greetings",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "괜찮아요",
+    "englishTranslation": "It's okay",
+    "pronunciationGuide": "Gwaenchana yo",
+    "category": "greetings",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "잘 부탁드립니다",
+    "englishTranslation": "Please take care of me",
+    "pronunciationGuide": "Jal butak deurimnida",
+    "category": "greetings",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "만나서 반갑습니다",
+    "englishTranslation": "Nice to meet you",
+    "pronunciationGuide": "Mannaseo bangapseumnida",
+    "category": "greetings",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "밥",
+    "englishTranslation": "Rice",
+    "pronunciationGuide": "Bap",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "물",
+    "englishTranslation": "Water",
+    "pronunciationGuide": "Mul",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "김치",
+    "englishTranslation": "Kimchi",
+    "pronunciationGuide": "Kimchi",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "불고기",
+    "englishTranslation": "Bulgogi",
+    "pronunciationGuide": "Bulgogi",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "비빔밥",
+    "englishTranslation": "Bibimbap",
+    "pronunciationGuide": "Bibimbap",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "라면",
+    "englishTranslation": "Ramen",
+    "pronunciationGuide": "Ramyeon",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "커피",
+    "englishTranslation": "Coffee",
+    "pronunciationGuide": "Keopi",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "차",
+    "englishTranslation": "Tea",
+    "pronunciationGuide": "Cha",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "빵",
+    "englishTranslation": "Bread",
+    "pronunciationGuide": "Ppang",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "과일",
+    "englishTranslation": "Fruit",
+    "pronunciationGuide": "Gwail",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "사과",
+    "englishTranslation": "Apple",
+    "pronunciationGuide": "Sagwa",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "바나나",
+    "englishTranslation": "Banana",
+    "pronunciationGuide": "Banana",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "오렌지",
+    "englishTranslation": "Orange",
+    "pronunciationGuide": "Orenji",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "포도",
+    "englishTranslation": "Grape",
+    "pronunciationGuide": "Podo",
+    "category": "food",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "하나",
+    "englishTranslation": "One",
+    "pronunciationGuide": "Hana",
+    "category": "numbers",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "둘",
+    "englishTranslation": "Two",
+    "pronunciationGuide": "Dul",
+    "category": "numbers",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "셋",
+    "englishTranslation": "Three",
+    "pronunciationGuide": "Set",
+    "category": "numbers",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "넷",
+    "englishTranslation": "Four",
+    "pronunciationGuide": "Net",
+    "category": "numbers",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "다섯",
+    "englishTranslation": "Five",
+    "pronunciationGuide": "Daseot",
+    "category": "numbers",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "여섯",
+    "englishTranslation": "Six",
+    "pronunciationGuide": "Yeoseot",
+    "category": "numbers",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "일곱",
+    "englishTranslation": "Seven",
+    "pronunciationGuide": "Ilgop",
+    "category": "numbers",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "여덟",
+    "englishTranslation": "Eight",
+    "pronunciationGuide": "Yeodeol",
+    "category": "numbers",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "아홉",
+    "englishTranslation": "Nine",
+    "pronunciationGuide": "Ahop",
+    "category": "numbers",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "열",
+    "englishTranslation": "Ten",
+    "pronunciationGuide": "Yeol",
+    "category": "numbers",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "가족",
+    "englishTranslation": "Family",
+    "pronunciationGuide": "Gajok",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "어머니",
+    "englishTranslation": "Mother",
+    "pronunciationGuide": "Eomeoni",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "아버지",
+    "englishTranslation": "Father",
+    "pronunciationGuide": "Abeoji",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "아들",
+    "englishTranslation": "Son",
+    "pronunciationGuide": "Adeul",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "딸",
+    "englishTranslation": "Daughter",
+    "pronunciationGuide": "Ttal",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "할머니",
+    "englishTranslation": "Grandmother",
+    "pronunciationGuide": "Halmeoni",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "할아버지",
+    "englishTranslation": "Grandfather",
+    "pronunciationGuide": "Harabeoji",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "형",
+    "englishTranslation": "Older brother (for males)",
+    "pronunciationGuide": "Hyeong",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "오빠",
+    "englishTranslation": "Older brother (for females)",
+    "pronunciationGuide": "Oppa",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "언니",
+    "englishTranslation": "Older sister (for females)",
+    "pronunciationGuide": "Eonni",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "누나",
+    "englishTranslation": "Older sister (for males)",
+    "pronunciationGuide": "Nuna",
+    "category": "family",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "빨강",
+    "englishTranslation": "Red",
+    "pronunciationGuide": "Ppalgaeng",
+    "category": "colors",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "파랑",
+    "englishTranslation": "Blue",
+    "pronunciationGuide": "Palang",
+    "category": "colors",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "노랑",
+    "englishTranslation": "Yellow",
+    "pronunciationGuide": "Nolang",
+    "category": "colors",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "초록",
+    "englishTranslation": "Green",
+    "pronunciationGuide": "Chorok",
+    "category": "colors",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "검정",
+    "englishTranslation": "Black",
+    "pronunciationGuide": "Geomjeong",
+    "category": "colors",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "하양",
+    "englishTranslation": "White",
+    "pronunciationGuide": "Hayang",
+    "category": "colors",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "분홍",
+    "englishTranslation": "Pink",
+    "pronunciationGuide": "Bunhong",
+    "category": "colors",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "보라",
+    "englishTranslation": "Purple",
+    "pronunciationGuide": "Bora",
+    "category": "colors",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "주황",
+    "englishTranslation": "Orange",
+    "pronunciationGuide": "Juhwang",
+    "category": "colors",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "갈색",
+    "englishTranslation": "Brown",
+    "pronunciationGuide": "Galsaek",
+    "category": "colors",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "집",
+    "englishTranslation": "House",
+    "pronunciationGuide": "Jip",
+    "category": "places",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "학교",
+    "englishTranslation": "School",
+    "pronunciationGuide": "Hakgyo",
+    "category": "places",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "병원",
+    "englishTranslation": "Hospital",
+    "pronunciationGuide": "Byeongwon",
+    "category": "places",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "식당",
+    "englishTranslation": "Restaurant",
+    "pronunciationGuide": "Sikdang",
+    "category": "places",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "공원",
+    "englishTranslation": "Park",
+    "pronunciationGuide": "Gongwon",
+    "category": "places",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "시장",
+    "englishTranslation": "Market",
+    "pronunciationGuide": "Sijang",
+    "category": "places",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "은행",
+    "englishTranslation": "Bank",
+    "pronunciationGuide": "Eunhaeng",
+    "category": "places",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "공항",
+    "englishTranslation": "Airport",
+    "pronunciationGuide": "Gonghang",
+    "category": "places",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "기차역",
+    "englishTranslation": "Train station",
+    "pronunciationGuide": "Gichayeok",
+    "category": "places",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "버스 정류장",
+    "englishTranslation": "Bus stop",
+    "pronunciationGuide": "Beoseu jeongnyujang",
+    "category": "places",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "시간",
+    "englishTranslation": "Time",
+    "pronunciationGuide": "Sigan",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "오늘",
+    "englishTranslation": "Today",
+    "pronunciationGuide": "Oneul",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "내일",
+    "englishTranslation": "Tomorrow",
+    "pronunciationGuide": "Naeil",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "어제",
+    "englishTranslation": "Yesterday",
+    "pronunciationGuide": "Eoje",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "아침",
+    "englishTranslation": "Morning",
+    "pronunciationGuide": "Achime",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "점심",
+    "englishTranslation": "Lunch",
+    "pronunciationGuide": "Jeomsim",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "저녁",
+    "englishTranslation": "Evening",
+    "pronunciationGuide": "Jeonyeok",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "밤",
+    "englishTranslation": "Night",
+    "pronunciationGuide": "Bam",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "월요일",
+    "englishTranslation": "Monday",
+    "pronunciationGuide": "Woryoil",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "화요일",
+    "englishTranslation": "Tuesday",
+    "pronunciationGuide": "Hwayoil",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "수요일",
+    "englishTranslation": "Wednesday",
+    "pronunciationGuide": "Suyoil",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "목요일",
+    "englishTranslation": "Thursday",
+    "pronunciationGuide": "Mogyoil",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "금요일",
+    "englishTranslation": "Friday",
+    "pronunciationGuide": "Geumyoil",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "토요일",
+    "englishTranslation": "Saturday",
+    "pronunciationGuide": "Toyoil",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "일요일",
+    "englishTranslation": "Sunday",
+    "pronunciationGuide": "Iryoil",
+    "category": "time",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "날씨",
+    "englishTranslation": "Weather",
+    "pronunciationGuide": "Nalssi",
+    "category": "weather",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "맑음",
+    "englishTranslation": "Sunny",
+    "pronunciationGuide": "Malgeum",
+    "category": "weather",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "비",
+    "englishTranslation": "Rain",
+    "pronunciationGuide": "Bi",
+    "category": "weather",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "눈",
+    "englishTranslation": "Snow",
+    "pronunciationGuide": "Nun",
+    "category": "weather",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "바람",
+    "englishTranslation": "Wind",
+    "pronunciationGuide": "Baram",
+    "category": "weather",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "더움",
+    "englishTranslation": "Hot",
+    "pronunciationGuide": "Deoum",
+    "category": "weather",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "추움",
+    "englishTranslation": "Cold",
+    "pronunciationGuide": "Chuum",
+    "category": "weather",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "덥다",
+    "englishTranslation": "Hot (to be)",
+    "pronunciationGuide": "Deopda",
+    "category": "weather",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "춥다",
+    "englishTranslation": "Cold (to be)",
+    "pronunciationGuide": "Chupda",
+    "category": "weather",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "좋다",
+    "englishTranslation": "Good",
+    "pronunciationGuide": "Jota",
+    "category": "adjectives",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "나쁘다",
+    "englishTranslation": "Bad",
+    "pronunciationGuide": "Nappeuda",
+    "category": "adjectives",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "크다",
+    "englishTranslation": "Big",
+    "pronunciationGuide": "Keuda",
+    "category": "adjectives",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "작다",
+    "englishTranslation": "Small",
+    "pronunciationGuide": "Jakda",
+    "category": "adjectives",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "빠르다",
+    "englishTranslation": "Fast",
+    "pronunciationGuide": "Ppareuda",
+    "category": "adjectives",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "느리다",
+    "englishTranslation": "Slow",
+    "pronunciationGuide": "Neurida",
+    "category": "adjectives",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "예쁘다",
+    "englishTranslation": "Pretty",
+    "pronunciationGuide": "Yeppeuda",
+    "category": "adjectives",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "귀엽다",
+    "englishTranslation": "Cute",
+    "pronunciationGuide": "Gwiyeopda",
+    "category": "adjectives",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "쉬다",
+    "englishTranslation": "Easy",
+    "pronunciationGuide": "Swida",
+    "category": "adjectives",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "어렵다",
+    "englishTranslation": "Difficult",
+    "pronunciationGuide": "Eoryeopda",
+    "category": "adjectives",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "먹다",
+    "englishTranslation": "To eat",
+    "pronunciationGuide": "Meokda",
+    "category": "verbs",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "마시다",
+    "englishTranslation": "To drink",
+    "pronunciationGuide": "Masida",
+    "category": "verbs",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "가다",
+    "englishTranslation": "To go",
+    "pronunciationGuide": "Gada",
+    "category": "verbs",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "오다",
+    "englishTranslation": "To come",
+    "pronunciationGuide": "Oda",
+    "category": "verbs",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "보다",
+    "englishTranslation": "To see",
+    "pronunciationGuide": "Boda",
+    "category": "verbs",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "듣다",
+    "englishTranslation": "To hear",
+    "pronunciationGuide": "Deutda",
+    "category": "verbs",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "말하다",
+    "englishTranslation": "To speak",
+    "pronunciationGuide": "Malhada",
+    "category": "verbs",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "읽다",
+    "englishTranslation": "To read",
+    "pronunciationGuide": "Ilkda",
+    "category": "verbs",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "쓰다",
+    "englishTranslation": "To write",
+    "pronunciationGuide": "Sseuda",
+    "category": "verbs",
+    "difficultyLevel": "beginner"
+  },
+  {
+    "koreanWord": "자다",
+    "englishTranslation": "To sleep",
+    "pronunciationGuide": "Jada",
+    "category": "verbs",
+    "difficultyLevel": "beginner"
+  }
+]
